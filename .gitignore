@@ -1,0 +1,9 @@
+**/.lake/
+**/build/
+**/lake-manifest.json
+.venv/
+site/
+*.olean
+*.ilean
+*.c
+*.o

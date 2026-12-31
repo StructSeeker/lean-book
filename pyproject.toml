@@ -1,0 +1,11 @@
+[project]
+name = "understanding-lean-4-book"
+version = "1.0.0"
+description = "An advanced textbook and implementation reference for Lean 4"
+requires-python = ">=3.11"
+dependencies = [
+    "mkdocs-material>=9.8,<10",
+]
+
+[tool.uv]
+package = false

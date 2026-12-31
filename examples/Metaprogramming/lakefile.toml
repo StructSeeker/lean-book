@@ -1,0 +1,6 @@
+name = "Metaprogramming"
+version = "0.1.0"
+defaultTargets = ["Metaprogramming"]
+
+[[lean_lib]]
+name = "Metaprogramming"

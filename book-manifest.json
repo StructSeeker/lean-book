@@ -1,0 +1,442 @@
+{
+  "title": "Understanding Lean 4: An Advanced Textbook and Implementation Reference",
+  "edition": "1.0.0",
+  "prepared": "2026-12-31",
+  "language": "English",
+  "audience": "Advanced learners with PLT and dependent type theory background",
+  "scope": [
+    "Lean 4 core",
+    "Mathlib architecture and proof engineering"
+  ],
+  "technical_depth": "Balanced: formal foundations, implementation-oriented explanations, and practical experiments",
+  "lean_baseline": "leanprover/lean4:v4.37.1",
+  "mathlib_baseline": "mathlib4:v4.37.1",
+  "toc": "docs/00-frontmatter/toc.md",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "path": "introduction.md",
+      "status": "Written"
+    },
+    {
+      "title": "How to read this book",
+      "path": "how-to-read.md",
+      "status": "Written"
+    },
+    {
+      "title": "Prerequisites",
+      "path": "prerequisites.md",
+      "status": "Written"
+    },
+    {
+      "title": "Version and compatibility policy",
+      "path": "version-policy.md",
+      "status": "Written"
+    },
+    {
+      "title": "Terminology",
+      "path": "terminology.md",
+      "status": "Written"
+    },
+    {
+      "title": "Errata and design corrections",
+      "path": "errata-and-design-corrections.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../01-foundations/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "1. Type theory and the shape of Lean's core",
+      "path": "../01-foundations/type-theory.md",
+      "status": "Written"
+    },
+    {
+      "title": "2. Universes, `Prop`, and proof irrelevance",
+      "path": "../01-foundations/universes-prop.md",
+      "status": "Written"
+    },
+    {
+      "title": "3. Inductive families, equality, and quotients",
+      "path": "../01-foundations/inductives-equality.md",
+      "status": "Written"
+    },
+    {
+      "title": "4. Computability, classical axioms, and propositions",
+      "path": "../01-foundations/computability.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../02-kernel/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "5. The core expression language",
+      "path": "../02-kernel/expressions.md",
+      "status": "Written"
+    },
+    {
+      "title": "6. Typing, conversion, and reduction",
+      "path": "../02-kernel/typechecking-reduction.md",
+      "status": "Written"
+    },
+    {
+      "title": "7. Declarations, environments, and the trusted boundary",
+      "path": "../02-kernel/environment-trust.md",
+      "status": "Written"
+    },
+    {
+      "title": "8. Kernel algorithms and performance",
+      "path": "../02-kernel/kernel-algorithms.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../03-frontend/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "9. The processing pipeline",
+      "path": "../03-frontend/pipeline.md",
+      "status": "Written"
+    },
+    {
+      "title": "10. Syntax trees, parsers, and macros",
+      "path": "../03-frontend/syntax-macros.md",
+      "status": "Written"
+    },
+    {
+      "title": "11. Elaboration as type-directed constraint solving",
+      "path": "../03-frontend/elaboration.md",
+      "status": "Written"
+    },
+    {
+      "title": "12. Metavariables and unification",
+      "path": "../03-frontend/metavariables-unification.md",
+      "status": "Written"
+    },
+    {
+      "title": "13. Typeclass synthesis and coercions",
+      "path": "../03-frontend/typeclasses-coercions.md",
+      "status": "Written"
+    },
+    {
+      "title": "14. Info Trees, diagnostics, and editor feedback",
+      "path": "../03-frontend/info-trees.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../04-declarations/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "15. Definitions, equations, and recursion",
+      "path": "../04-declarations/definitions-recursion.md",
+      "status": "Written"
+    },
+    {
+      "title": "16. Pattern-match compilation and dependent elimination",
+      "path": "../04-declarations/pattern-matching.md",
+      "status": "Written"
+    },
+    {
+      "title": "17. Well-founded recursion and partial computation",
+      "path": "../04-declarations/well-founded.md",
+      "status": "Written"
+    },
+    {
+      "title": "18. Coinductive predicates and lazy programming",
+      "path": "../04-declarations/coinduction-laziness.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../05-metaprogramming/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "19. The metaprogramming monad architecture",
+      "path": "../05-metaprogramming/monad-architecture.md",
+      "status": "Written"
+    },
+    {
+      "title": "20. Building tactics and term elaborators",
+      "path": "../05-metaprogramming/tactics-elaborators.md",
+      "status": "Written"
+    },
+    {
+      "title": "21. Commands, attributes, and environment extensions",
+      "path": "../05-metaprogramming/environment-extensions.md",
+      "status": "Written"
+    },
+    {
+      "title": "22. Deriving handlers and syntax extensions",
+      "path": "../05-metaprogramming/deriving-syntax.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../06-proof-engineering/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "23. Proof terms and tactic execution",
+      "path": "../06-proof-engineering/proof-terms-tactics.md",
+      "status": "Written"
+    },
+    {
+      "title": "24. Simplification and congruence",
+      "path": "../06-proof-engineering/simplifier.md",
+      "status": "Written"
+    },
+    {
+      "title": "25. Search and automation: Aesop, Grind, and friends",
+      "path": "../06-proof-engineering/automation.md",
+      "status": "Written"
+    },
+    {
+      "title": "26. Reflection and decision procedures",
+      "path": "../06-proof-engineering/reflection.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../07-compiler-runtime/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "27. From declarations to executable code",
+      "path": "../07-compiler-runtime/compiler-runtime.md",
+      "status": "Written"
+    },
+    {
+      "title": "28. Erasure, representation, memory, and concurrency",
+      "path": "../07-compiler-runtime/runtime-details.md",
+      "status": "Written"
+    },
+    {
+      "title": "29. FFI and effects",
+      "path": "../07-compiler-runtime/ffi-effects.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../08-mathlib/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "30. Mathlib architecture and contribution model",
+      "path": "../08-mathlib/architecture.md",
+      "status": "Written"
+    },
+    {
+      "title": "31. Typeclass-based mathematical structures",
+      "path": "../08-mathlib/algebraic-hierarchy.md",
+      "status": "Written"
+    },
+    {
+      "title": "32. Bundled morphisms, notation, and API design",
+      "path": "../08-mathlib/bundled-morphisms-api.md",
+      "status": "Written"
+    },
+    {
+      "title": "33. Mathlib proof engineering and automation",
+      "path": "../08-mathlib/proof-engineering.md",
+      "status": "Written"
+    },
+    {
+      "title": "34. Analysis, topology, and category theory as case studies",
+      "path": "../08-mathlib/case-studies.md",
+      "status": "Written"
+    },
+    {
+      "title": "Part overview",
+      "path": "../09-ecosystem/README.md",
+      "status": "Written"
+    },
+    {
+      "title": "35. Modules, Lake, and reproducible builds",
+      "path": "../09-ecosystem/modules-lake.md",
+      "status": "Written"
+    },
+    {
+      "title": "36. OLean files, exports, and independent kernels",
+      "path": "../09-ecosystem/validation.md",
+      "status": "Written"
+    },
+    {
+      "title": "37. Lean as a library, LSP, and documentation",
+      "path": "../09-ecosystem/lean-as-library.md",
+      "status": "Written"
+    },
+    {
+      "title": "38. Verification-condition generation and embedded DSLs",
+      "path": "../09-ecosystem/vcgen-dsl.md",
+      "status": "Written"
+    },
+    {
+      "title": "First experiments and validation workflow",
+      "path": "../10-laboratories/first-labs.md",
+      "status": "Written"
+    },
+    {
+      "title": "Inspecting expressions and declarations",
+      "path": "../10-laboratories/inspect-expr.md",
+      "status": "Written"
+    },
+    {
+      "title": "A miniature elaborator",
+      "path": "../10-laboratories/mini-elaborator.md",
+      "status": "Written"
+    },
+    {
+      "title": "A tactic from `MetaM` to `TacticM`",
+      "path": "../10-laboratories/mini-tactic.md",
+      "status": "Written"
+    },
+    {
+      "title": "An environment extension",
+      "path": "../10-laboratories/environment-extension.md",
+      "status": "Written"
+    },
+    {
+      "title": "Compiler and runtime experiments",
+      "path": "../10-laboratories/compiler-lab.md",
+      "status": "Written"
+    },
+    {
+      "title": "API index",
+      "path": "../appendices/api-index.md",
+      "status": "Written"
+    },
+    {
+      "title": "Monads and contexts quick reference",
+      "path": "../appendices/monads.md",
+      "status": "Written"
+    },
+    {
+      "title": "Syntax and command reference",
+      "path": "../appendices/syntax-reference.md",
+      "status": "Written"
+    },
+    {
+      "title": "Mathlib structure and tactic index",
+      "path": "../appendices/mathlib-index.md",
+      "status": "Written"
+    },
+    {
+      "title": "Glossary",
+      "path": "../appendices/glossary.md",
+      "status": "Written"
+    },
+    {
+      "title": "Source-code reading index",
+      "path": "../appendices/source-index.md",
+      "status": "Written"
+    },
+    {
+      "title": "Version history and migration notes",
+      "path": "../appendices/version-history.md",
+      "status": "Written"
+    },
+    {
+      "title": "Primary documentation and papers",
+      "path": "../references/primary-sources.md",
+      "status": "Written"
+    },
+    {
+      "title": "Further reading",
+      "path": "../references/further-reading.md",
+      "status": "Written"
+    },
+    {
+      "title": "Crosswalk to the original reference outline",
+      "path": "00-frontmatter/reference-outline-crosswalk.md",
+      "status": "Written"
+    },
+    {
+      "title": "Source-code reading index",
+      "path": "appendices/source-index.md",
+      "status": "Written"
+    },
+    {
+      "title": "Foundational supplement: Inductive types",
+      "path": "04-declarations/inductive-types.md",
+      "status": "Written"
+    },
+    {
+      "title": "Foundational supplement: Recursors and induction principles",
+      "path": "04-declarations/recursors-induction.md",
+      "status": "Written"
+    },
+    {
+      "title": "Debugging and diagnostics playbook",
+      "path": "../appendices/debugging-playbook.md",
+      "status": "Written"
+    }
+  ],
+  "validation": {
+    "lean_installed_in_authoring_environment": false,
+    "examples_claimed_as_executed": false,
+    "local_markdown_links_checked": true,
+    "dedicated_lean_checking_for_0_8_0": false,
+    "dedicated_lean_checking_for_1_0_0": false,
+    "manuscript_complete": true
+  },
+  "release_notes": [
+    "Expanded kernel type inference, conversion, WHNF, and declaration validation.",
+    "Expanded elaboration as type-directed constraint solving.",
+    "Expanded metavariables and unification with contextual assignment constraints.",
+    "Completed the Info Trees and editor feedback chapter.",
+    "Added a crosswalk to the original reference outline and a source-code reading index.",
+    "Completed the declarations, inductive types, recursors, and recursion installment.",
+    "Expanded dependent pattern matching and equation compiler explanations.",
+    "Distinguished structural recursion, well-founded recursion, partial definitions, partial fixpoints, and coinductive predicates.",
+    "Added domain-theoretic and accessibility explanations with current reference links.",
+    "Expanded the monad architecture, including the separate CommandElabM context and the TacticM extension of TermElabM.",
+    "Completed the chapter on macros, syntax quotations, hygiene, term elaborators, and tactic elaborators.",
+    "Completed commands, attributes, and persistent environment extensions, including import/export lifecycle and a worked note-index extension.",
+    "Completed deriving handlers and output syntax extensions.",
+    "Added laboratories for a term elaborator, a tactic, and a persistent environment extension.",
+    "Added a separate Lean 4.37.1 Lake project for metaprogramming examples.",
+    "Completed the compiler/runtime part with chapters on runtime representation, erasure, reference counting, uniqueness, and concurrency.",
+    "Completed the FFI and effects chapter, covering IO, typed errors, resource management, the C ABI, unsafe boundaries, and runtime replacements.",
+    "Completed the compiler and runtime laboratory with IR, benchmarking, task, cancellation, and FFI-audit experiments.",
+    "Completed Part IX with chapters on Lake, reproducible builds, OLean artifacts, validation, independent kernels, LSP, documentation, embedding, and verification-condition generation.",
+    "Added a laboratory covering module builds, artifact inspection, axiom auditing, trust graphs, LSP observations, and a small arithmetic DSL.",
+    "Completed the API navigation, monad/context, syntax/command, and Mathlib structure/tactic appendices.",
+    "Added a phase-oriented debugging and diagnostics playbook, expanded the glossary, and completed the source-code reading and version-history references.",
+    "Completed the remaining foundations chapter on computability, classical axioms, decidability, and noncomputable definitions.",
+    "Expanded the Mathlib case studies into a substantive architectural treatment of topology, filters, measure theory, and category theory.",
+    "Completed the expression and declaration inspection laboratory with Expr, Environment, elaboration, and context exercises.",
+    "Marked the manuscript complete as edition 1.0.0; Lean/Lake compilation remains explicitly unverified in the authoring environment."
+  ],
+  "laboratories": [
+    {
+      "title": "Proof automation",
+      "path": "docs/10-laboratories/proof-automation.md",
+      "status": "Written"
+    },
+    {
+      "title": "Compiler and runtime experiments",
+      "path": "docs/10-laboratories/compiler-lab.md",
+      "status": "Written"
+    },
+    {
+      "title": "Ecosystem and validation experiments",
+      "path": "docs/10-laboratories/ecosystem-lab.md",
+      "status": "Written"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Proof automation examples",
+      "path": "examples/Mathlib/ProofAutomation.lean",
+      "project": "examples/Mathlib"
+    }
+  ]
+}

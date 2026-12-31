@@ -1,0 +1,126 @@
+site_name: Understanding Lean 4
+site_description: An advanced textbook and implementation reference for Lean 4
+site_dir: site
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Table of contents: 00-frontmatter/toc.md
+  - Front matter:
+      - Introduction: 00-frontmatter/introduction.md
+      - How to read this book: 00-frontmatter/how-to-read.md
+      - Prerequisites: 00-frontmatter/prerequisites.md
+      - Version and compatibility policy: 00-frontmatter/version-policy.md
+      - Edition: VERSION.md
+      - Terminology: 00-frontmatter/terminology.md
+      - Errata and design corrections: 00-frontmatter/errata-and-design-corrections.md
+      - Crosswalk to the original reference outline: 00-frontmatter/reference-outline-crosswalk.md
+  - Part I — Foundations:
+      - Overview: 01-foundations/README.md
+      - Type theory: 01-foundations/type-theory.md
+      - Universes, Prop, and proof irrelevance: 01-foundations/universes-prop.md
+      - Inductive families, equality, and quotients: 01-foundations/inductives-equality.md
+      - Computability, classical axioms, and propositions: 01-foundations/computability.md
+  - Part II — The kernel:
+      - Overview: 02-kernel/README.md
+      - The core expression language: 02-kernel/expressions.md
+      - Typing, conversion, and reduction: 02-kernel/typechecking-reduction.md
+      - Declarations, environments, and the trusted boundary: 02-kernel/environment-trust.md
+      - Kernel algorithms and performance: 02-kernel/kernel-algorithms.md
+  - Part III — The frontend:
+      - Overview: 03-frontend/README.md
+      - The processing pipeline: 03-frontend/pipeline.md
+      - Syntax trees, parsers, and macros: 03-frontend/syntax-macros.md
+      - Elaboration as type-directed constraint solving: 03-frontend/elaboration.md
+      - Metavariables and unification: 03-frontend/metavariables-unification.md
+      - Typeclass synthesis and coercions: 03-frontend/typeclasses-coercions.md
+      - Info Trees and editor feedback: 03-frontend/info-trees.md
+  - Part IV — Declarations and recursion:
+      - Overview: 04-declarations/README.md
+      - Definitions, equations, and recursion: 04-declarations/definitions-recursion.md
+      - Inductive types: 04-declarations/inductive-types.md
+      - Recursors and induction principles: 04-declarations/recursors-induction.md
+      - Pattern-match compilation: 04-declarations/pattern-matching.md
+      - Well-founded recursion: 04-declarations/well-founded.md
+      - Coinductive predicates and lazy programming: 04-declarations/coinduction-laziness.md
+  - Part V — Metaprogramming:
+      - Overview: 05-metaprogramming/README.md
+      - Monad architecture: 05-metaprogramming/monad-architecture.md
+      - Tactics and term elaborators: 05-metaprogramming/tactics-elaborators.md
+      - Commands and environment extensions: 05-metaprogramming/environment-extensions.md
+      - Deriving handlers and syntax extensions: 05-metaprogramming/deriving-syntax.md
+  - Part VI — Proof engineering:
+      - Overview: 06-proof-engineering/README.md
+      - Proof terms and tactic execution: 06-proof-engineering/proof-terms-tactics.md
+      - Simplification and congruence: 06-proof-engineering/simplifier.md
+      - Search and automation: 06-proof-engineering/automation.md
+      - Reflection and decision procedures: 06-proof-engineering/reflection.md
+  - Part VII — Compiler and runtime:
+      - Overview: 07-compiler-runtime/README.md
+      - From declarations to executable code: 07-compiler-runtime/compiler-runtime.md
+      - Erasure, representation, memory, and concurrency: 07-compiler-runtime/runtime-details.md
+      - FFI and effects: 07-compiler-runtime/ffi-effects.md
+  - Part VIII — Mathlib:
+      - Overview: 08-mathlib/README.md
+      - Mathlib architecture: 08-mathlib/architecture.md
+      - Typeclass-based mathematical structures: 08-mathlib/algebraic-hierarchy.md
+      - Bundled morphisms and API design: 08-mathlib/bundled-morphisms-api.md
+      - Mathlib proof engineering: 08-mathlib/proof-engineering.md
+      - Analysis, topology, and category theory: 08-mathlib/case-studies.md
+  - Part IX — Ecosystem and validation:
+      - Overview: 09-ecosystem/README.md
+      - Modules, Lake, and reproducible builds: 09-ecosystem/modules-lake.md
+      - OLean files and independent kernels: 09-ecosystem/validation.md
+      - Lean as a library, LSP, and documentation: 09-ecosystem/lean-as-library.md
+      - Verification-condition generation and embedded DSLs: 09-ecosystem/vcgen-dsl.md
+  - Laboratories:
+      - Overview: 10-laboratories/README.md
+      - First experiments and validation workflow: 10-laboratories/first-labs.md
+      - Inspecting expressions and declarations: 10-laboratories/inspect-expr.md
+      - A miniature elaborator: 10-laboratories/mini-elaborator.md
+      - A tactic from MetaM to TacticM: 10-laboratories/mini-tactic.md
+      - An environment extension: 10-laboratories/environment-extension.md
+      - Proof automation: 10-laboratories/proof-automation.md
+      - Compiler and runtime experiments: 10-laboratories/compiler-lab.md
+      - Ecosystem and validation experiments: 10-laboratories/ecosystem-lab.md
+  - Appendices and references:
+      - Overview: appendices/README.md
+      - API index: appendices/api-index.md
+      - Monads and contexts: appendices/monads.md
+      - Syntax and command reference: appendices/syntax-reference.md
+      - Mathlib structure and tactic index: appendices/mathlib-index.md
+      - Debugging and diagnostics playbook: appendices/debugging-playbook.md
+      - Glossary: appendices/glossary.md
+      - Source-code reading index: appendices/source-index.md
+      - Version history and migration notes: appendices/version-history.md
+      - Primary documentation and papers: references/primary-sources.md
+      - Further reading: references/further-reading.md
